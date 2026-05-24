@@ -5,16 +5,16 @@
 
 ## 📊 项目可视化成果
 ### 1. 家庭用电量每日趋势
-![用电量时序趋势](images/daily_trend.png)
+![用电量时序趋势](images/daily_power_trend.png)
 
 ### 2. 时间序列分解（趋势/季节/残差）
-![时序分解](images/seasonal_decompose.png)
+![时序分解](images/time_series_decompose.png)
 
 ### 3. 模型拟合值与真实值对比
-![拟合效果对比](images/fit_compare.png)
+![拟合效果对比](images/model_fit_compare.png)
 
 ### 4. 未来14天用电量预测结果
-![14天预测结果](images/forecast_result.png)
+![14天预测结果](images/14day_power_forecast.png)
 
 ## 🧮 模型评估指标
 - 模型 AIC：-307.08
